@@ -1,0 +1,28 @@
+
+[tool.poetry]
+name = "intraday-pattern-miner"
+version = "0.1.0"
+description = "Web app for Template Grid intraday pattern mining"
+authors = ["Perplexity AI"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = {extras=["standard"], version="^0.30.0"}
+sqlalchemy = "^2.0.32"
+psycopg2-binary = "^2.9.9"
+pydantic = "^2.8.2"
+celery = "^5.4.0"
+redis = "^5.0.7"
+requests = "^2.32.3"
+streamlit = "^1.37.0"
+pandas = "^2.2.2"
+numpy = "^2.0.1"
+kaggle = "^1.6.14"
+nbformat = "^5.10.4"
+nbconvert = "^7.16.4"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.2"
+black = "^24.8.0"
+ruff = "^0.6.3"
